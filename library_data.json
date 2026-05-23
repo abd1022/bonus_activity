@@ -1,0 +1,29 @@
+{
+  "books": {
+    "ISBN123": {
+      "isbn": "ISBN123",
+      "title": "Book Title",
+      "author": "Author Name",
+      "year": 2024,
+      "total_copies": 2,
+      "available_copies": 2
+    },
+    "TEST-001": {
+      "isbn": "TEST-001",
+      "title": "Test Book",
+      "author": "Test Author",
+      "year": 2026,
+      "total_copies": 1,
+      "available_copies": 1
+    }
+  },
+  "members": {
+    "M001": {
+      "member_id": "M001",
+      "name": "Bob",
+      "phone": "555-1234",
+      "email": "bob@example.com"
+    }
+  },
+  "loans": []
+}
